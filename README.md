@@ -1,4 +1,4 @@
-# Color Wheel 1.4.6 — Public beta / Bêta publique
+# Color Wheel 1.4.6 — Version validée / Stable release
 
 **Roue chromatique et harmonies pour Adobe Illustrator.**  
 **HSV color wheel and color harmonies for Adobe Illustrator.**
@@ -30,7 +30,7 @@ Pour mettre à jour une installation déjà fonctionnelle, quitter Illustrator, 
 
 ### Compatibilité et limites
 
-Version bêta, extension CEP 12 ciblant Illustrator 29 et suivants. Le panneau a été utilisé sous Illustrator 2027 sur Mac Apple Silicon. Des problèmes intermittents de rendu CEP ont été observés, notamment lors du redimensionnement : le panneau peut nécessiter un ajustement manuel de sa hauteur. La compatibilité avec toutes les configurations, notamment Windows, n'est pas vérifiée. Le calcul des harmonies est basé sur HSV ; l'aperçu n'est pas une épreuve colorimétrique certifiée. En CMJN, Illustrator effectue la conversion.
+Version 1.4.6 validée par l'auteur le 29 décembre 2026 sous Illustrator 2027 sur Mac Apple Silicon. Extension CEP 12 ciblant Illustrator 29 et suivants. Des problèmes intermittents de rendu CEP ont été observés, notamment lors du redimensionnement : le panneau peut nécessiter un ajustement manuel de sa hauteur. La compatibilité avec toutes les configurations, notamment Windows, n'est pas vérifiée. Le calcul des harmonies est basé sur HSV ; l'aperçu n'est pas une épreuve colorimétrique certifiée. En CMJN, Illustrator effectue la conversion.
 
 ## English
 
@@ -55,7 +55,7 @@ Color Wheel is an independent CEP extension for Adobe Illustrator, giving direct
 
 ### Compatibility and limitations
 
-Public beta targeting CEP 12 and Illustrator 29+. The panel has been used with Illustrator 2027 on Apple Silicon Macs. Intermittent CEP rendering and resizing issues have been observed; manual panel resizing may be necessary. Windows compatibility and all other configurations have not been verified. HSV harmonies and screen colors are not certified color proofs; Illustrator handles CMYK conversion.
+Version 1.4.6 approved by the author on December 29, 2026 using Illustrator 2027 on Apple Silicon macOS. Targets CEP 12 and Illustrator 29+. Intermittent CEP rendering and resizing issues have been observed; manual panel resizing may be necessary. Windows compatibility and all other configurations have not been verified. HSV harmonies and screen colors are not certified color proofs; Illustrator handles CMYK conversion.
 
 ## Licence / License
 

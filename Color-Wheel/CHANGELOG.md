@@ -4,7 +4,7 @@
 - Accès direct au sélecteur d'harmonies, sans bouton intermédiaire.
 - Curseurs, aperçu et palette légèrement compactés ; textes principaux et poignées conservés.
 - AutoVisible désactivé dans le manifeste pour les nouvelles installations, conformément au précédent dépannage.
-- Calcul des harmonies et intégration Illustrator inchangés ; validation CEP sur Mac requise.
+- Calcul des harmonies et intégration Illustrator inchangés ; validation par l'auteur sous Illustrator 2027 sur Mac Apple Silicon le 29 décembre 2026. Windows et autres configurations non vérifiés.
 
 ## 1.4.5 — 2026-12-02
 - Analogues ordonnés par écart angulaire croissant, teinte principale au centre ; même ordre pour le nuancier et la copie HEX.
