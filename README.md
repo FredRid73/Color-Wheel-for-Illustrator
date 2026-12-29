@@ -1,7 +1,15 @@
-# Color Wheel 1.4.6 — Version validée / Stable release
+# Color Wheel — Color Harmony Extension for Adobe Illustrator
 
 **Roue chromatique et harmonies pour Adobe Illustrator.**  
 **HSV color wheel and color harmonies for Adobe Illustrator.**
+
+**Version 1.4.6 — Version validée / Stable release** · [Téléchargement / Download](https://github.com/FredRid73/Color-Wheel-for-Illustrator/releases/tag/v1.4.6)
+
+<p align="center">
+  <img src="docs/color-wheel-panel.webp" width="353" alt="Color Wheel HSV color wheel panel in Adobe Illustrator, with saturation and brightness sliders, HEX input and swatch group creation" />
+</p>
+
+*Panneau Color Wheel dans Illustrator / Color Wheel panel in Illustrator.*
 
 [Français](#français) · [English](#english) · [Historique / Changelog](Color-Wheel/CHANGELOG.md) · [Licence / License](LICENSE.md)
 
