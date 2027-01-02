@@ -5,6 +5,8 @@
 
 **Version 1.4.6 — Version validée / Stable release** · [**Téléchargement direct / Direct download — ZIP**](https://github.com/FredRid73/Color-Wheel-for-Illustrator/releases/download/v1.4.6/Color-Wheel-1.4.6.zip) · [Release](https://github.com/FredRid73/Color-Wheel-for-Illustrator/releases/tag/v1.4.6)
 
+**Version de test 1.4.7 / Test build 1.4.7** — [Téléchargement ZIP / Download ZIP](https://github.com/FredRid73/Color-Wheel-for-Illustrator/raw/test-1.4.7/downloads/Color-Wheel-1.4.7-test.zip) · [Code de test / Test branch](https://github.com/FredRid73/Color-Wheel-for-Illustrator/tree/test-1.4.7). Correctif de hauteur minimale, validation Illustrator en attente / Minimum height fix, Illustrator validation pending.
+
 <p align="center">
   <img src="docs/color-wheel-panel.webp" width="353" alt="Color Wheel HSV color wheel panel in Adobe Illustrator, with saturation and brightness sliders, HEX input and swatch group creation" />
 </p>
