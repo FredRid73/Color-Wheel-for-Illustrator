@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<ExtensionManifest Version="7.0" ExtensionBundleId="com.fredrid73.colorwheel" ExtensionBundleVersion="1.4.6" ExtensionBundleName="Color Wheel">
-<ExtensionList><Extension Id="com.fredrid73.colorwheel.panel" Version="1.4.6"/></ExtensionList>
+<ExtensionManifest Version="7.0" ExtensionBundleId="com.fredrid73.colorwheel" ExtensionBundleVersion="1.4.7" ExtensionBundleName="Color Wheel">
+<ExtensionList><Extension Id="com.fredrid73.colorwheel.panel" Version="1.4.7"/></ExtensionList>
 <ExecutionEnvironment><HostList><Host Name="ILST" Version="[29.0,99.9]"/></HostList><LocaleList><Locale Code="All"/></LocaleList><RequiredRuntimeList><RequiredRuntime Name="CSXS" Version="12.0"/></RequiredRuntimeList></ExecutionEnvironment>
-<DispatchInfoList><Extension Id="com.fredrid73.colorwheel.panel"><DispatchInfo><Resources><MainPath>./index.html</MainPath><ScriptPath>./host.jsx</ScriptPath></Resources><Lifecycle><AutoVisible>false</AutoVisible></Lifecycle><UI><Type>Panel</Type><Menu>Color Wheel</Menu><Geometry><Size><Height>640</Height><Width>280</Width></Size><MinSize><Height>360</Height><Width>220</Width></MinSize></Geometry></UI></DispatchInfo></Extension></DispatchInfoList>
+<DispatchInfoList><Extension Id="com.fredrid73.colorwheel.panel"><DispatchInfo><Resources><MainPath>./index.html</MainPath><ScriptPath>./host.jsx</ScriptPath></Resources><Lifecycle><AutoVisible>false</AutoVisible></Lifecycle><UI><Type>Panel</Type><Menu>Color Wheel</Menu><Geometry><Size><Height>540</Height><Width>280</Width></Size><MinSize><Height>500</Height><Width>220</Width></MinSize></Geometry></UI></DispatchInfo></Extension></DispatchInfoList>
 </ExtensionManifest>

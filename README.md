@@ -1,3 +1,7 @@
+> **Version de test 1.4.7 / Test version 1.4.7** — hauteur minimale du panneau et redimensionnement de la roue. À valider dans Illustrator ; l’étirement visuel signalé reste à confirmer. / Minimum panel height and wheel sizing; Illustrator validation pending.
+>
+> [**Télécharger la version de test / Download test ZIP**](downloads/Color-Wheel-1.4.7-test.zip) · La version stable reste 1.4.6 / Stable release remains 1.4.6.
+
 # Color Wheel — Color Harmony Extension for Adobe Illustrator
 
 **Roue chromatique et harmonies pour Adobe Illustrator.**  

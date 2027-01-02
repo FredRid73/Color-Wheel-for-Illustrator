@@ -1,4 +1,4 @@
-# Color Wheel — 1.4.6 — version validée
+# Color Wheel — 1.4.7 — correctif à valider
 
 Panneau CEP Illustrator : roue HSV, réglages de saturation et de valeur, saisie HEX, aperçu RVB, application au fond ou au contour de la sélection automatiquement au relâchement. La cible suit Illustrator via app.isStrokeActive() (repli isFillActive). La cible native est relue lors de chaque application : X dans Illustrator suffit. Les indicateurs fond/contour et les messages de succès sont masqués ; les erreurs restent visibles. En cas d'API indisponible, aucune couleur n'est appliquée. Groupes, tracés, tracés transparents et blocs texte pris en charge ; images et objets spéciaux ignorés. Sans sélection, modifie la couleur par défaut du document. En CMJN, conversion via Illustrator ; les couleurs écran ne garantissent pas la correspondance imprimée.
 
@@ -25,3 +25,6 @@ Le menu des harmonies est visible dès l'ouverture. Les curseurs, l'aperçu HEX/
 
 
 Licence : voir [LICENSE.md](LICENSE.md).
+
+## Version 1.4.7 — test
+Hauteur minimale du panneau demandée : 500 px, hauteur initiale 540 px. La roue s’ajuste à l’espace restant ; si Illustrator ne respecte pas cette limite, un défilement vertical permet d’atteindre les commandes. Remplacer le dossier complet après avoir quitté Illustrator, car le manifeste a changé. La version 1.4.6 reste la dernière version validée sous Illustrator.

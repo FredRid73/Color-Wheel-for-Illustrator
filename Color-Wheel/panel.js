@@ -18,11 +18,23 @@ window.addEventListener('blur',function(){drag=false;});
 satEl.oninput=function(){s=Number(satEl.value)/100;render();};satEl.onchange=live;
 vEl.oninput=function(){v=Number(vEl.value)/100;render();};vEl.onchange=live;
 hex.onchange=function(){var m=/^#?([0-9a-f]{6})$/i.exec(hex.value);if(!m){showError('Code HEX invalide');render();return;}active=baseIndex();var n=parseInt(m[1],16),r=(n>>16)/255,g=((n>>8)&255)/255,b=(n&255)/255,max=Math.max(r,g,b),min=Math.min(r,g,b),d=max-min;v=max;s=max?d/max:0;if(d){h=(60*(max===r?((g-b)/d+6)%6:max===g?(b-r)/d+2:(r-g)/d+4))%360;}vEl.value=v*100;render();live();};
-function showError(message){status.textContent=message;status.style.display=message?'block':'none';}
-document.getElementById('rule').onchange=function(){rule=this.value;active=baseIndex();if(angleByRule[rule]!==undefined){angle=angleByRule[rule];document.getElementById('angle').value=angle;document.getElementById('angleText').textContent=angle+'°';}document.getElementById('angleRow').style.display=/^(analog|split|tetra)$/.test(rule)?'block':'none';render();};
+// Preserve the controls when CEP restores a smaller panel than the manifest requests.
+function fitWheel(){
+ var root=document.documentElement;
+ var height=root.clientHeight||window.innerHeight;
+ var width=Math.max(1,root.clientWidth-16);
+ var fixed=document.body.getBoundingClientRect().height-canvas.getBoundingClientRect().height;
+ var size=Math.floor(Math.min(260,width,Math.max(145,Math.min(height*.39,height-fixed-3))));
+ canvas.style.width=size+'px';
+ canvas.style.height='auto';
+}
+window.addEventListener('resize',fitWheel);
+function showError(message){status.textContent=message;status.style.display=message?'block':'none';fitWheel();}
+document.getElementById('rule').onchange=function(){rule=this.value;active=baseIndex();if(angleByRule[rule]!==undefined){angle=angleByRule[rule];document.getElementById('angle').value=angle;document.getElementById('angleText').textContent=angle+'°';}document.getElementById('angleRow').style.display=/^(analog|split|tetra)$/.test(rule)?'block':'none';render();fitWheel();};
 document.getElementById('angle').oninput=function(){angle=Number(this.value);angleByRule[rule]=angle;document.getElementById('angleText').textContent=angle+'°';render();};
-document.getElementById('save').onclick=function(){if(!window.__adobe_cep__)return;var data=colors().map(function(p){return hsv(p.h,p.s,p.v).join(',');}).join(';');window.__adobe_cep__.evalScript('CW_savePalette("'+data+'","'+rule+'")',function(r){status.textContent=r;status.style.display='block';});};
+document.getElementById('save').onclick=function(){if(!window.__adobe_cep__)return;var data=colors().map(function(p){return hsv(p.h,p.s,p.v).join(',');}).join(';');window.__adobe_cep__.evalScript('CW_savePalette("'+data+'","'+rule+'")',function(r){status.textContent=r;status.style.display='block';fitWheel();});};
 document.getElementById('copy').onclick=function(){var t=document.createElement('textarea');t.value=colors().map(function(p){return hexOf(hsv(p.h,p.s,p.v));}).join(', ');document.body.appendChild(t);t.select();var ok=false;try{ok=document.execCommand('copy');}catch(e){}document.body.removeChild(t);showError(ok?'Palette copiée.':'Copie indisponible.');};
 document.getElementById('reference').onclick=function(){if(!window.__adobe_cep__)return;window.__adobe_cep__.evalScript('CW_reference()',function(r){if(/^#[0-9A-F]{6}$/i.test(r)){hex.value=r;var oldApply=apply;apply=function(){};try{hex.onchange();}finally{apply=oldApply;}}else showError(r);});};
 render();
+fitWheel();
 })();

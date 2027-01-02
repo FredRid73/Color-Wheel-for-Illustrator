@@ -1,5 +1,11 @@
 # Historique
 
+## 1.4.7 — 2027-01-02 — à valider dans Illustrator
+- Hauteur minimale CEP de 500 px (au lieu de 360), hauteur initiale 540 px.
+- Roue ajustée à la hauteur disponible sans réduire les textes ; les boutons du bas restent de même hauteur.
+- Défilement de secours si Illustrator restaure des dimensions inférieures à la limite.
+- Calculs et intégration Illustrator inchangés.
+
 ## 1.4.6 — 2026-12-29
 - Accès direct au sélecteur d'harmonies, sans bouton intermédiaire.
 - Curseurs, aperçu et palette légèrement compactés ; textes principaux et poignées conservés.

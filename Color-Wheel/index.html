@@ -1,7 +1,8 @@
 <!doctype html><html lang="fr"><meta charset="utf-8"><title>Color Wheel</title><style>
 *{box-sizing:border-box}
+html{overflow-x:hidden;overflow-y:auto}
 body{margin:0;padding:8px;background:#303030;color:#eee;font:13px Arial,sans-serif}
-canvas{display:block;width:100%;max-width:min(260px,39vh);margin:2px auto;touch-action:none;cursor:crosshair}
+canvas{display:block;width:min(100%,260px,39vh);max-width:100%;margin:2px auto;touch-action:none;cursor:crosshair}
 label{display:block;margin:4px 0}
 input[type=text],button,select{background:#424242;color:white;border:1px solid #777;border-radius:4px;padding:5px;font:inherit}
 button{cursor:pointer;flex:1}
@@ -17,6 +18,7 @@ input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:17px;heigh
 #palette button.active{outline:2px solid white;outline-offset:0}
 #rule,#save{width:100%;margin:2px 0}
 #angleRow{display:none}
-#copy,#reference{width:calc(50% - 3px);font-size:11px;margin:2px 0;vertical-align:top}
+#actions{display:flex;gap:4px;margin:2px 0}
+#copy,#reference{flex:1;min-width:0;font-size:11px;margin:0;white-space:normal}
 </style>
-<body><div id="options"><select id="rule" aria-label="Harmonie chromatique"><option value="free">Couleur libre</option><option value="analog">Analogues</option><option value="mono">Monochromatiques</option><option value="triad">Triadiques</option><option value="comp">Complémentaires</option><option value="split">Complémentaires divisées</option><option value="tetra">Tétradiques</option><option value="square">Carré</option><option value="shade">Nuances</option></select><label id="angleRow">Écart angulaire <span id="angleText">15°</span><input id="angle" type="range" min="5" max="60" value="15"></label></div><canvas id="wheel" width="300" height="300" aria-label="Roue teinte saturation"></canvas><label>Saturation <input id="sat" type="range" min="0" max="100" value="100"></label><label>Luminosité <input id="val" type="range" min="0" max="100" value="100"></label><div class="row"><div id="preview"></div><input id="hex" type="text" maxlength="7" aria-label="Couleur hexadécimale"></div><div id="rgb"></div><div id="harmonies"><div id="palette"></div><button id="save">Ajouter au nuancier</button><button id="copy">Copier la palette</button><button id="reference">Couleur de la sélection</button></div><div id="status"></div><script src="panel.js"></script></body></html>
+<body><div id="options"><select id="rule" aria-label="Harmonie chromatique"><option value="free">Couleur libre</option><option value="analog">Analogues</option><option value="mono">Monochromatiques</option><option value="triad">Triadiques</option><option value="comp">Complémentaires</option><option value="split">Complémentaires divisées</option><option value="tetra">Tétradiques</option><option value="square">Carré</option><option value="shade">Nuances</option></select><label id="angleRow">Écart angulaire <span id="angleText">15°</span><input id="angle" type="range" min="5" max="60" value="15"></label></div><canvas id="wheel" width="300" height="300" aria-label="Roue teinte saturation"></canvas><label>Saturation <input id="sat" type="range" min="0" max="100" value="100"></label><label>Luminosité <input id="val" type="range" min="0" max="100" value="100"></label><div class="row"><div id="preview"></div><input id="hex" type="text" maxlength="7" aria-label="Couleur hexadécimale"></div><div id="rgb"></div><div id="harmonies"><div id="palette"></div><button id="save">Ajouter au nuancier</button><div id="actions"><button id="copy">Copier la palette</button><button id="reference">Couleur de la sélection</button></div></div><div id="status"></div><script src="panel.js"></script></body></html>
