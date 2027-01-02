@@ -3,7 +3,7 @@
 **Roue chromatique et harmonies pour Adobe Illustrator.**  
 **HSV color wheel and color harmonies for Adobe Illustrator.**
 
-**Version 1.4.6 — Version validée / Stable release** · [Téléchargement / Download](https://github.com/FredRid73/Color-Wheel-for-Illustrator/releases/tag/v1.4.6)
+**Version 1.4.6 — Version validée / Stable release** · [**Téléchargement direct / Direct download — ZIP**](https://github.com/FredRid73/Color-Wheel-for-Illustrator/releases/download/v1.4.6/Color-Wheel-1.4.6.zip) · [Release](https://github.com/FredRid73/Color-Wheel-for-Illustrator/releases/tag/v1.4.6)
 
 <p align="center">
   <img src="docs/color-wheel-panel.webp" width="353" alt="Color Wheel HSV color wheel panel in Adobe Illustrator, with saturation and brightness sliders, HEX input and swatch group creation" />
@@ -27,7 +27,7 @@ Color Wheel est une extension CEP indépendante pour Adobe Illustrator. Le panne
 
 ### Installation sur macOS
 
-1. Télécharger l'archive du dépôt : **Code → Download ZIP**, puis la décompresser.
+1. Télécharger [**Color-Wheel-1.4.6.zip**](https://github.com/FredRid73/Color-Wheel-for-Illustrator/releases/download/v1.4.6/Color-Wheel-1.4.6.zip), puis la décompresser. Aucune compilation nécessaire.
 2. Quitter Illustrator.
 3. Copier le dossier intérieur `Color-Wheel` (contenant `CSXS/manifest.xml`, `index.html`, `panel.js` et `host.jsx`) dans :
    `~/Library/Application Support/Adobe/CEP/extensions/`
@@ -54,7 +54,7 @@ Color Wheel is an independent CEP extension for Adobe Illustrator, giving direct
 
 ### Installation on macOS
 
-1. Download the repository archive (**Code → Download ZIP**) and extract it.
+1. Download [**Color-Wheel-1.4.6.zip**](https://github.com/FredRid73/Color-Wheel-for-Illustrator/releases/download/v1.4.6/Color-Wheel-1.4.6.zip) and extract it. No compilation required.
 2. Quit Illustrator.
 3. Copy the inner `Color-Wheel` folder, containing `CSXS/manifest.xml` and the panel files, to:
    `~/Library/Application Support/Adobe/CEP/extensions/`
